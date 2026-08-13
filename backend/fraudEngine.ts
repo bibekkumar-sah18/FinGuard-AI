@@ -25,7 +25,7 @@ export function evaluateFraudRisk(
   tx: TransactionInput,
   history: UserHistory
 ): FraudAnalysisResult {
-  let score = 5; // Base line safety score
+  let score = 5; // Base line safety score 
   const reasons: string[] = [];
 
   // Income transactions are usually safe unless extremely large and unusual
